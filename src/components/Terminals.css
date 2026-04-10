@@ -1,0 +1,19 @@
+.terminal{
+    display: flex;
+    justify-content: space-around;
+background-color: #191919;
+color: white;
+height: 300px;
+}
+.inp{
+    display: flex;
+    flex-direction: column;
+width: 300px;
+height: 330px;
+}
+input{
+    margin-top: 20px;
+    background:none;
+    border: white solid 1px;
+    padding: 5px;
+}

@@ -1,0 +1,7 @@
+.b{
+    display: flex;
+    justify-content: space-around;
+}
+.mt{
+    margin-top: 100px;
+}

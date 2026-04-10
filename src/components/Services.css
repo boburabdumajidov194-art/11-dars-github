@@ -1,0 +1,9 @@
+.h1{
+    text-align: center;
+    color: red;
+}
+.card{
+    width: 1200px;
+    height: 493px;
+    margin-left: 60px;
+}

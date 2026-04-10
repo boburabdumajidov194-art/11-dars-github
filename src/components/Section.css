@@ -1,0 +1,17 @@
+.ota{
+    display: flex;
+justify-content: space-around;
+}
+.rasm{
+    width: 634px;
+    height: 578px;
+}
+.matn{
+    color:  #E92129;
+}
+.gap{
+    margin-top: 70px;
+    width: 478px;
+    height: 340px;
+    font-size: 30px;
+}
